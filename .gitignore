@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+plots*/
+tmp*/
+
+data/*
+!data/README.md
+
+res/*
+!res/saved_models/
+res/saved_models/*
+!res/saved_models/README.md
